@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from 'next'
 import Script from 'next/script'
-import { IBM_Plex_Sans } from 'next/font/google'
+import { Archivo } from 'next/font/google'
 import { SITO_CONFIG as C, URL_SITO } from '@/sito.config'
 import './globals.css'
 import Rivela from '@/components/Rivela'
 
 // Caratteri scaricati al momento della build e serviti dal sito (nessuna richiesta a Google dal browser).
-const testo = IBM_Plex_Sans({ subsets: ['latin'], weight: ['400', '500', '600', '700'], display: 'swap', variable: '--f-testo' })
+const testo = Archivo({ subsets: ['latin'], weight: ['400', '500', '600', '700'], display: 'swap', variable: '--f-testo' })
 
 export const metadata: Metadata = {
   metadataBase: new URL(URL_SITO),
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 }
 
 // Colore della barra del browser sul telefono.
-export const viewport: Viewport = { themeColor: '#2e7a4d' }
+export const viewport: Viewport = { themeColor: '#6b3e8e' }
 
 // Chi siamo, in formato leggibile da Google e dai motori AI (schema.org).
 const o = C.organizzazione

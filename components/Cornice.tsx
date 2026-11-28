@@ -61,7 +61,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
         <div className="w">
           <Link href="/" className="marchio" aria-label={`${C.nome}, pagina iniziale`}>
             <span className="marchio-segno">
-              <Icona n="check" size={20} />
+              <Icona n="cartellino" size={20} />
             </span>
             {C.nome}
           </Link>
@@ -98,7 +98,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
             <div>
               <Link href="/" className="marchio">
                 <span className="marchio-segno">
-                  <Icona n="check" size={20} />
+                  <Icona n="cartellino" size={20} />
                 </span>
                 {C.nome}
               </Link>

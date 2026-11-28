@@ -1,26 +1,26 @@
-/* Aprire Attività: neutri caldi, un verde misurato, ordine da guida tecnica. */
+/* Vendi Attività: inchiostro blu notte, prugna per le azioni, un oro per i segnali. */
 :root {
-  --c-ink: #1b1f1c;
-  --c-ink-2: #464b47;
-  --c-muted: #61665f;
-  --c-blu: #2e7a4d;
-  --c-blu-2: #36905b;
-  --c-mare: #1f2a24;
-  --c-mare-2: #2a3a31;
-  --c-acc: #7fd1a0;
-  --c-acc-2: #cfe9d8;
-  --c-cielo: #f4f3ef;
-  --c-cielo-2: #e7e5df;
-  --c-line: #e3e1da;
-  --c-verde-soft: #e9f4ed;
+  --c-ink: #1f2433;
+  --c-ink-2: #464a5a;
+  --c-muted: #646877;
+  --c-blu: #6b3e8e;
+  --c-blu-2: #7d50a2;
+  --c-mare: #1f2433;
+  --c-mare-2: #2c3247;
+  --c-acc: #e9b44c;
+  --c-acc-2: #f5e1b5;
+  --c-cielo: #f5f3f7;
+  --c-cielo-2: #ebe6f0;
+  --c-line: #e0dae6;
+  --c-verde-soft: #f1eaf6;
   --c-ambra: #9a6512;
   --c-ambra-soft: #fbf1df;
   --r-s: 8px;
   --r-m: 12px;
   --r-l: 18px;
   --r-xl: 24px;
-  --ombra: 0 1px 2px rgba(27, 31, 28, 0.05), 0 10px 28px -14px rgba(27, 31, 28, 0.18);
-  --ombra-forte: 0 28px 56px -26px rgba(27, 31, 28, 0.35);
+  --ombra: 0 1px 2px rgba(31, 36, 51, 0.05), 0 10px 28px -14px rgba(31, 36, 51, 0.18);
+  --ombra-forte: 0 28px 56px -26px rgba(31, 36, 51, 0.35);
   --w: 1240px;
   --pad: clamp(20px, 4vw, 40px);
   --f: var(--f-testo), system-ui, sans-serif;
@@ -47,7 +47,7 @@ img, svg { display: block; max-width: 100%; }
 .btn:hover svg { transform: translateX(3px); }
 .btn:active { transform: translateY(1px); }
 .btn:disabled { opacity: .55; cursor: not-allowed; }
-.btn-pieno { background: var(--c-blu); color: #fff; box-shadow: 0 8px 20px -10px rgba(46, 122, 77, .7); }
+.btn-pieno { background: var(--c-blu); color: #fff; box-shadow: 0 8px 20px -10px rgba(107, 62, 142, .7); }
 .btn-pieno:hover { background: var(--c-blu-2); }
 .btn-bianco { background: #fff; color: var(--c-mare); }
 .btn-bianco:hover { background: var(--c-cielo); }
@@ -126,7 +126,7 @@ a.carta { text-decoration: none; color: inherit; }
 .carta p { font-size: 15.5px; color: var(--c-ink-2); }
 
 /* equipaggio */
-.pannello-blu { position: relative; overflow: hidden; border-radius: var(--r-xl); background: radial-gradient(70% 80% at 100% 0%, rgba(127, 209, 160, .14), rgba(127, 209, 160, 0) 60%), linear-gradient(150deg, var(--c-mare-2), var(--c-mare)); color: rgba(236, 240, 237, .82); padding: clamp(32px, 5vw, 64px); }
+.pannello-blu { position: relative; overflow: hidden; border-radius: var(--r-xl); background: radial-gradient(70% 80% at 100% 0%, rgba(127, 209, 160, .14), rgba(127, 209, 160, 0) 60%), linear-gradient(150deg, var(--c-mare-2), var(--c-mare)); color: rgba(242, 238, 246, .82); padding: clamp(32px, 5vw, 64px); }
 .pannello-blu h2, .pannello-blu h3 { color: #fff; }
 .pannello-blu .occhiello { color: var(--c-acc); }
 .due { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 64px); align-items: center; }
@@ -361,7 +361,7 @@ body { background: #fff; }
 
 /* apertura chiara, con la carta a quadretti */
 .ap-apertura { position: relative; padding: clamp(48px, 7vw, 88px) 0 clamp(64px, 8vw, 104px); background: linear-gradient(180deg, #fbfaf7, var(--c-cielo)); border-bottom: 1px solid var(--c-line); overflow: hidden; }
-.ap-apertura::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(27, 31, 28, .045) 1px, transparent 1px), linear-gradient(90deg, rgba(27, 31, 28, .045) 1px, transparent 1px); background-size: 32px 32px; mask-image: radial-gradient(80% 70% at 30% 40%, #000, transparent); pointer-events: none; }
+.ap-apertura::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(31, 36, 51, .045) 1px, transparent 1px), linear-gradient(90deg, rgba(31, 36, 51, .045) 1px, transparent 1px); background-size: 32px 32px; mask-image: radial-gradient(80% 70% at 30% 40%, #000, transparent); pointer-events: none; }
 .ap-griglia { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
 .ap-testo h1 { font-size: clamp(2.5rem, 5vw, 4.1rem); line-height: 1.04; letter-spacing: -0.03em; }
 .ap-testo .verde { color: var(--c-blu); }
