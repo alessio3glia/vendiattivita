@@ -17,6 +17,9 @@ def scrivi(cartella, slug, meta, corpo):
 NT = 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:'
 CC = NT + 'stato:regio.decreto:1942-03-16;262'
 F = {
+    'cc768bis': ('Codice civile, artt. 768-bis e seguenti (patto di famiglia)', CC + '~art768bis'),
+    'tus3': ('D.Lgs. 31 ottobre 1990, n. 346, art. 3, comma 4-ter (esenzione per i trasferimenti d’azienda ai discendenti)', NT + 'stato:decreto.legislativo:1990-10-31;346~art3'),
+    'iva35': ('D.P.R. 26 ottobre 1972, n. 633, art. 35 (dichiarazione di cessazione attività)', NT + 'stato:decreto.del.presidente.della.repubblica:1972-10-26;633~art35'),
     'cc2555': ('Codice civile, artt. 2555-2562 (azienda e trasferimento)', CC + '~art2555'),
     'cc2556': ('Codice civile, art. 2556 (forma e deposito del contratto)', CC + '~art2556'),
     'cc2557': ('Codice civile, art. 2557 (divieto di concorrenza)', CC + '~art2557'),

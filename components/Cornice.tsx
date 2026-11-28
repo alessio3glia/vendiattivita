@@ -82,6 +82,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
               { href: '/guide/come-vendere-un-attivita', nome: 'Come vendere un’attività' },
               { href: '/guide/come-valutare-un-attivita', nome: 'Valutazione' },
               { href: '/guide/imposte-sulla-cessione-d-azienda', nome: 'Imposte' },
+              { href: '/calcolo-imposta-registro-cessione', nome: 'Calcolo imposta di registro' },
               ...(haLuoghi ? [{ href: `/${C.luoghi.base}`, nome: 'Città' }] : []),
             ]}
           />

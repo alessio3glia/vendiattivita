@@ -265,7 +265,7 @@ Un negozio senza immobili ceduto a 80.000 euro, ripartiti tra avviamento e attre
 
 ## Le altre tasse
 
-Per chi vende può nascere una **plusvalenza**, tassata come reddito: le regole sono in [plusvalenza dalla vendita dell’attività](/guide/plusvalenza-vendita-attivita). Le regole sulle imposte cambiano spesso: prima dell’atto il calcolo va confermato dal notaio o dal commercialista.
+Per chi vende può nascere una **plusvalenza**, tassata come reddito: le regole sono in [plusvalenza dalla vendita dell’attività](/guide/plusvalenza-vendita-attivita). Per una stima usa il [calcolo dell’imposta di registro](/calcolo-imposta-registro-cessione). Le regole sulle imposte cambiano spesso: prima dell’atto il calcolo va confermato dal notaio o dal commercialista.
 ''')
 
 g('plusvalenza-vendita-attivita', 'Plusvalenza dalla vendita di un’attività: come si calcola e come si tassa',
@@ -663,6 +663,95 @@ g('mediatore-per-vendere-un-attivita', 'Chi può fare da intermediario nella ven
 4. **Coordinamento** con notaio e commercialista fino all’atto e al subingresso.
 
 Con il modulo di questa pagina puoi chiederci una valutazione gratuita e decidere poi se affidarci la vendita.
+''')
+
+g('cessione-di-ramo-d-azienda', 'Cessione di ramo d’azienda: vendere solo una parte dell’attività',
+  'Si può vendere solo una parte dell’attività, per esempio uno dei punti vendita, purché sia un’articolazione funzionalmente autonoma (art. 2112, comma 5, c.c.). Valgono le stesse regole della cessione d’azienda: atto dal notaio, deposito entro 30 giorni, imposta di registro.',
+  'contratto', 'Ramo d’azienda',
+  {'Definizione': 'articolazione funzionalmente autonoma (art. 2112, c. 5, c.c.)', 'Forma': 'come la cessione d’azienda (art. 2556 c.c.)', 'Dipendenti': 'passano quelli addetti al ramo'},
+  [('Posso vendere uno solo dei miei due negozi?', 'Sì: un punto vendita con i suoi beni, contratti e personale è il caso tipico di ramo d’azienda.'),
+   ('I debiti del ramo passano al compratore?', 'Restano a chi vende, ma chi compra risponde di quelli del ramo che risultano dai libri contabili (art. 2560 c.c.).')],
+  ['cc2112', 'cc2556', 'cc2560', 'dpr131'],
+  '''
+# Cessione di ramo d’azienda: vendere solo una parte dell’attività
+
+**Non serve vendere tutto. Un ramo d’azienda, cioè un’articolazione dell’attività capace di funzionare da sola (art. 2112, comma 5, del Codice civile), si può cedere come un’azienda intera: atto dal notaio, deposito al Registro delle imprese entro 30 giorni, imposta di registro.**
+
+## Esempi di ramo
+
+- Uno dei **punti vendita** di una catena.
+- Il **laboratorio** separato dalla vendita.
+- Una **linea di prodotti** con il suo personale e i suoi contratti.
+
+## Cosa passa
+
+| Elemento | Regola |
+|---|---|
+| Beni e contratti del ramo | passano al compratore |
+| Dipendenti addetti al ramo | continuano con il compratore (art. 2112) |
+| Debiti del ramo | restano a chi vende; chi compra risponde di quelli nei libri contabili (art. 2560) |
+| Titoli e licenze del punto vendita | subingresso del compratore |
+
+## Cosa scrivere nell’atto
+
+Il perimetro esatto: beni, contratti, dipendenti e crediti che fanno parte del ramo, e cosa resta a chi vende. Le imposte si calcolano come per la [cessione d’azienda](/guide/imposte-sulla-cessione-d-azienda).
+''')
+
+g('passare-l-attivita-ai-figli', 'Passare l’attività ai figli: patto di famiglia, donazione o vendita',
+  'L’imprenditore può trasferire l’azienda ai figli con il patto di famiglia (art. 768-bis c.c.), con atto pubblico e la partecipazione del coniuge e degli altri legittimari. I trasferimenti d’azienda a discendenti e coniuge sono esenti dall’imposta di donazione se chi riceve prosegue l’attività per almeno cinque anni.',
+  'contratto', 'Passaggio ai figli',
+  {'Patto di famiglia': 'artt. 768-bis e seguenti c.c., atto pubblico', 'Esenzione imposta di donazione': 'a discendenti e coniuge, se proseguono l’attività per 5 anni (D.Lgs. 346/1990, art. 3, c. 4-ter)', 'Alternativa': 'vendita o affitto d’azienda al figlio'},
+  [('Il patto di famiglia esclude liti tra fratelli?', 'È pensato per questo: gli altri legittimari partecipano e vengono liquidati, e quanto ricevuto non è soggetto a collazione o riduzione.'),
+   ('Posso vendere l’attività a mio figlio?', 'Sì, come a qualsiasi compratore, con atto dal notaio e imposta di registro; il prezzo deve essere reale.')],
+  ['cc768bis', 'tus3', 'cc2556'],
+  '''
+# Passare l’attività ai figli: patto di famiglia, donazione o vendita
+
+**Per trasferire l’attività di famiglia ai figli ci sono tre strade: venderla, donarla o usare il patto di famiglia (artt. 768-bis e seguenti del Codice civile), lo strumento pensato apposta per passare l’impresa a uno o più discendenti senza liti future con gli altri eredi.**
+
+## Le tre strade
+
+| Strada | Come funziona | Imposte |
+|---|---|---|
+| Patto di famiglia | atto pubblico, con il coniuge e gli altri legittimari che vengono liquidati | esenzione se chi riceve prosegue l’attività per 5 anni |
+| Donazione dell’azienda | atto pubblico di donazione | stessa esenzione, alle stesse condizioni |
+| Vendita | come a un estraneo, con un prezzo reale | imposta di registro |
+
+## L’esenzione
+
+I trasferimenti di aziende a favore di discendenti e coniuge non pagano l’imposta di successione e donazione se chi riceve prosegue l’esercizio dell’attività per almeno cinque anni (D.Lgs. 346/1990, art. 3, comma 4-ter).
+
+## Cosa valutare
+
+- Se il figlio ha i **requisiti** per l’attività o deve nominare un preposto.
+- Gli **altri figli**: il patto di famiglia serve proprio a regolare la loro posizione.
+- Il **subingresso** al Comune resta necessario: [subingresso e licenze](/guide/subingresso-e-licenze).
+''')
+
+g('chiudere-partita-iva-dopo-la-vendita', 'Dopo la vendita dell’attività: chiusura della partita IVA e cancellazione',
+  'Se vendi l’unica azienda e smetti di lavorare come imprenditore, devi comunicare la cessazione: chiusura della partita IVA entro 30 giorni (D.P.R. 633/1972, art. 35) e cancellazione dal Registro delle imprese e dall’INPS con la Comunicazione Unica.',
+  'fisco', 'Dopo la vendita',
+  {'Partita IVA': 'cessazione entro 30 giorni (art. 35 D.P.R. 633/1972)', 'Registro delle imprese': 'cancellazione con la Comunicazione Unica', 'Ultima dichiarazione': 'quella dell’anno della cessazione'},
+  [('Devo chiudere la partita IVA subito dopo il rogito?', 'Se cessi l’attività, la comunicazione va fatta entro 30 giorni dalla cessazione. Se hai altre attività, si comunica solo la variazione.'),
+   ('Chi compra usa la mia partita IVA?', 'No: chi compra lavora con la propria partita IVA e la propria posizione al Registro delle imprese.')],
+  ['iva35', 'cc2556'],
+  '''
+# Dopo la vendita dell’attività: chiusura della partita IVA e cancellazione
+
+**Con il rogito l’azienda passa al compratore, ma la tua posizione fiscale e previdenziale resta aperta finché non la chiudi. Se smetti di fare impresa, la cessazione della partita IVA va comunicata entro 30 giorni (D.P.R. 633/1972, art. 35).**
+
+## Le comunicazioni
+
+1. **Comunicazione Unica** alla Camera di Commercio: cancellazione dal Registro delle imprese o variazione, se resti in attività con altro.
+2. **Partita IVA**: cessazione entro 30 giorni, anche con la stessa Comunicazione Unica.
+3. **INPS**: chiusura della posizione da artigiano o commerciante.
+4. **Comune e SUAP**: il compratore presenta il subingresso; tu non devi più nulla per quel titolo.
+
+## Gli ultimi adempimenti fiscali
+
+- Ultima **liquidazione IVA** e dichiarazione dell’anno.
+- La **plusvalenza** della vendita va in dichiarazione: [come si tassa](/guide/plusvalenza-vendita-attivita).
+- Conserva l’**atto** e la documentazione per i controlli dell’Agenzia delle Entrate.
 ''')
 
 if __name__ == '__main__':

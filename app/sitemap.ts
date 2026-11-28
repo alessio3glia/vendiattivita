@@ -35,6 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       .filter((t) => articoli.some((a) => a.tema === t))
       .map((t) => voce(`/blog/tema/${t}`, ultimo, 0.5)),
     ...articoli.map((a) => voce(a.url, a.aggiornato, 0.7)),
+    voce('/calcolo-imposta-registro-cessione', '2026-11-28', 0.8),
     voce('/contatti', '2026-11-22', 0.6),
   ]
 }

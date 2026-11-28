@@ -53,4 +53,4 @@ Un negozio senza immobili ceduto a 80.000 euro, ripartiti tra avviamento e attre
 
 ## Le altre tasse
 
-Per chi vende può nascere una **plusvalenza**, tassata come reddito: le regole sono in [plusvalenza dalla vendita dell’attività](/guide/plusvalenza-vendita-attivita). Le regole sulle imposte cambiano spesso: prima dell’atto il calcolo va confermato dal notaio o dal commercialista.
+Per chi vende può nascere una **plusvalenza**, tassata come reddito: le regole sono in [plusvalenza dalla vendita dell’attività](/guide/plusvalenza-vendita-attivita). Per una stima usa il [calcolo dell’imposta di registro](/calcolo-imposta-registro-cessione). Le regole sulle imposte cambiano spesso: prima dell’atto il calcolo va confermato dal notaio o dal commercialista.
