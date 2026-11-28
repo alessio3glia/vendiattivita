@@ -16,7 +16,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ sezione: string }> }): Promise<Metadata> {
   const { sezione } = await params
-  if (sezione === C.luoghi.base) return { title: titolo(C.luoghi.titoloElenco), description: 'Aprire un’attività città per città: a quale SUAP e Camera di Commercio rivolgersi, cosa cambia rispetto alle regole nazionali e quanto costa.', alternates: { canonical: `/${sezione}` } }
+  if (sezione === C.luoghi.base) return { title: titolo(C.luoghi.titoloElenco), description: 'Vendere un’attività città per città: dove il notaio deposita l’atto, a quale SUAP si presenta il subingresso e le schede per tipo di attività.', alternates: { canonical: `/${sezione}` } }
   const p = trova('pagina', sezione)
   return p ? { title: titolo(p.titolo), description: descrizione(p.descrizione), alternates: { canonical: p.url } } : {}
 }
@@ -26,7 +26,7 @@ export default async function Page({ params }: { params: Promise<{ sezione: stri
   if (sezione === C.luoghi.base) {
     const voci = tutti('luogo')
     if (!voci.length) notFound()
-    return <Cornice html={paginaElenco({ eyb: C.nome, titolo: C.luoghi.titoloElenco, sotto: 'Le leggi sono nazionali, ma portale SUAP, diritti di istruttoria, zone tutelate e regolamenti su insegne e tavolini cambiano da città a città. Scegli la tua.', voci, percorso: [{ nome: 'Città' }] })} />
+    return <Cornice html={paginaElenco({ eyb: C.nome, titolo: C.luoghi.titoloElenco, sotto: 'La cessione d’azienda segue le stesse leggi in tutta Italia, ma Registro delle imprese e SUAP sono quelli della tua città. Scegli la tua.', voci, percorso: [{ nome: 'Città' }] })} />
   }
   const p = trova('pagina', sezione)
   if (!p || p.slug === 'home') notFound()

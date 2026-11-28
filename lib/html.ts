@@ -100,7 +100,7 @@ function attivitaInCitta(c: Contenuto) {
   if (!tutte.length) return ''
   const qui = new Map(tutti('foglia').filter((f) => f.citta?.includes(c.slug)).map((f) => [f.madre, f.url]))
   const gruppi = Object.entries(CATEGORIE).map(([id, nome]) => ({ nome, voci: tutte.filter((a) => a.tema === id) })).filter((g) => g.voci.length)
-  return `<section class="w blocco-citta"><h2>Che attività vuoi aprire a ${esc(c.luogo ?? '')}?</h2><p>Per ogni attività trovi requisiti, pratiche, codice ATECO, tempi, documenti e obblighi dopo l’apertura. Le regole nazionali valgono anche a ${esc(c.luogo ?? '')}; quelle locali le trovi qui sopra.</p>${gruppi
+  return `<section class="w blocco-citta"><h2>Che attività vuoi vendere a ${esc(c.luogo ?? '')}?</h2><p>Per ogni attività: come passa al compratore, requisiti, verifiche e documenti. Dove c’è, il link porta alla pagina dedicata a ${esc(c.luogo ?? '')}.</p>${gruppi
     .map((g) => `<h3 class="blocco-cat">${esc(g.nome)}</h3><div class="attivita-chip">${g.voci.map((a) => `<a href="${qui.get(a.slug) ?? a.url}">${esc(a.breve ?? a.titolo)}</a>`).join('')}</div>`)
     .join('')}</section>`
 }

@@ -1,0 +1,82 @@
+---
+titolo: 'Vendere una lavanderia a Reggio Emilia: subingresso, notaio e uffici'
+descrizione: 'Come vendere una lavanderia a Reggio Emilia: atto dal notaio depositato alla Camera di Commercio dell’Emilia, subingresso al SUAP del Comune di Reggio Emilia, requisiti di chi compra.'
+madre: vendere-una-lavanderia
+citta:
+- reggio-emilia
+luogo: Reggio Emilia
+breve: Reggio Emilia
+tema: servizi
+dati:
+  Attività: Lavanderia e tintoria
+  Città: Reggio Emilia (Emilia-Romagna)
+  Passaggio del titolo: Chi compra presenta il subingresso con i propri requisiti
+  Sportello unico: SUAP del Comune di Reggio Emilia
+  Deposito dell’atto: Registro delle imprese, Camera di Commercio dell’Emilia (Parma, Piacenza e Reggio Emilia)
+faq:
+- d: Dove si presenta il subingresso per una lavanderia a Reggio Emilia?
+  r: Al SUAP del Comune di Reggio Emilia. Servono firma digitale e PEC.
+- d: Dove viene depositato l’atto di vendita di Reggio Emilia?
+  r: Al Registro delle imprese della Camera di Commercio dell’Emilia (Parma, Piacenza e Reggio Emilia), entro 30 giorni, a cura del notaio.
+fonti:
+- nome: Codice civile, art. 2556 (forma e deposito del contratto)
+  url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262~art2556
+- nome: D.Lgs. 25 novembre 2016, n. 222 (regimi amministrativi, subingresso)
+  url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2016-11-25;222
+- nome: impresainungiorno.gov.it, scheda del SUAP di Reggio Emilia
+  url: https://www.impresainungiorno.gov.it/comune?codCatastale=H223
+- nome: impresainungiorno.gov.it, portale nazionale dei SUAP
+  url: https://www.impresainungiorno.gov.it
+pubblicato: '2026-11-28'
+aggiornato: '2026-11-28'
+---
+
+# Vendere una lavanderia a Reggio Emilia
+
+**Per vendere una lavanderia a Reggio Emilia si firma la cessione d’azienda dal notaio; chi compra presenta il subingresso con i propri requisiti. Gli uffici sono quelli di Reggio Emilia: SUAP del Comune di Reggio Emilia e Camera di Commercio dell’Emilia (Parma, Piacenza e Reggio Emilia).**
+
+Questa pagina unisce la [scheda su come vendere una lavanderia](/attivita/vendere-una-lavanderia) e le [informazioni per vendere un’attività a Reggio Emilia](/citta/reggio-emilia).
+
+## Come passa la lavanderia al compratore a Reggio Emilia
+
+Il titolo dell’attività resta a Reggio Emilia: cambia solo il titolare, con la comunicazione di **subingresso** al SUAP del Comune di Reggio Emilia. Il notaio deposita l’atto di cessione al Registro delle imprese della **Camera di Commercio dell’Emilia (Parma, Piacenza e Reggio Emilia)** entro 30 giorni.
+
+## Il SUAP di Reggio Emilia
+
+- Il SUAP di Reggio Emilia è uno sportello **singolo** del Comune.
+- Sul portale nazionale lo sportello è registrato come «SUAP COMUNE DI REGGIO EMILIA».
+- Recapito indicato sulla scheda ufficiale: Via Emilia San Pietro 12, 42121 Reggio Emilia (RE).
+- La scheda del SUAP sul portale nazionale impresainungiorno.gov.it non attiva i servizi di invio online del portale: prima di compilare una pratica conviene verificare sul sito del Comune quale piattaforma usa lo sportello. In Emilia-Romagna molti Comuni usano il portale regionale "Accesso unitario".
+- L’iscrizione dell’impresa si fa alla **Camera di Commercio dell’Emilia**, nata dall’accorpamento delle Camere di Parma, Piacenza e Reggio Emilia.
+
+## Le verifiche su la lavanderia
+
+Ogni regola qui sotto è un controllo che il compratore farà prima di firmare.
+
+- Le lavanderie self-service a gettone, con sole macchine a disposizione dei clienti, hanno in genere adempimenti ridotti: il regime esatto va verificato con il SUAP del tuo Comune.
+- Il lavaggio a secco con solventi può richiedere l’autorizzazione alle emissioni in atmosfera.
+- Gli scarichi delle macchine devono essere conformi alle regole del gestore della fognatura.
+
+## Cosa chiederà il compratore
+
+- Nomina del responsabile tecnico con l’idoneità della legge 84/2006 (non per le self-service)
+- Dati sugli scarichi delle acque e, per il lavaggio a secco, sulle emissioni
+- Planimetria con macchinari e zona clienti
+
+## Gli uffici a Reggio Emilia
+
+| Per cosa | Ufficio |
+|---|---|
+| SCIA, autorizzazioni, insegne, dehors | SUAP del Comune di Reggio Emilia |
+| Iscrizione dell’impresa, REA, albo artigiani | Camera di Commercio dell’Emilia (Parma, Piacenza e Reggio Emilia) |
+| Notifica sanitaria, controlli su alimenti e servizi alla persona | Dipartimento di prevenzione, azienda sanitaria territoriale competente per la provincia di Reggio nell'Emilia |
+| Prevenzione incendi | Vigili del Fuoco, comando competente per la provincia di Reggio nell'Emilia |
+| Partita IVA, registratore telematico, POS | Agenzia delle Entrate |
+
+## Fisco
+
+Niente IVA; imposta di registro del 3% su avviamento e beni mobili. Dettagli in [imposte sulla cessione](/guide/imposte-sulla-cessione-d-azienda).
+
+## Vendi una lavanderia a Reggio Emilia?
+
+Raccontaci la tua attività con il modulo qui sotto: la prima valutazione è gratuita e riservata.

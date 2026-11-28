@@ -3,7 +3,7 @@ import { tutti, type Tipo } from '@/lib/contenuti'
 
 // Sitemap divise per ramo dell'albero (/sitemaps/regioni.xml, ...): in Search Console si vede quale ramo viene indicizzato.
 // La sitemap completa resta /sitemap.xml.
-export const RAMI: Record<string, Tipo> = { attivita: 'attivita', guide: 'guida' }
+export const RAMI: Record<string, Tipo> = { attivita: 'attivita', foglie: 'foglia', citta: 'luogo', guide: 'guida' }
 
 export const revalidate = 3600
 export function generateStaticParams() {
