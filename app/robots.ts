@@ -3,7 +3,8 @@ import { SITO_CONFIG, URL_SITO } from '@/sito.config'
 
 // Accesso aperto a motori di ricerca e motori AI (ChatGPT, Perplexity, Claude, Gemini).
 export default function robots(): MetadataRoute.Robots {
-  const chiuso = ['/api/']
+  // Le richieste ?_rsc= sono i dati di navigazione interna di Next.js: non servono a Google e consumano scansioni.
+  const chiuso = ['/api/', '/*?_rsc=']
   // Sito in costruzione: nessun motore lo indicizza finché i contenuti non sono pronti.
   if (SITO_CONFIG.inCostruzione) return { rules: [{ userAgent: '*', disallow: '/' }] }
   return {
