@@ -60,7 +60,7 @@ export default function Home() {
       <div dangerouslySetInnerHTML={{ __html: faqLd }} />
 
       <section className="ap-apertura">
-        <img className="ap-foto" data-parallax="0.1" src={src(FOTO.borgo)} srcSet={srcSet(FOTO.borgo)} sizes="100vw" alt="" fetchPriority="high" style={{ objectPosition: FOTO.borgo.pos }} />
+        <img className="ap-foto" data-parallax="0.1" src={src(FOTO.bottega)} srcSet={srcSet(FOTO.bottega)} sizes="100vw" alt="" fetchPriority="high" style={{ objectPosition: "78% 50%" }} />
         <div className="w ap-griglia">
           <div className="ap-testo">
             <span className="occhiello">Valutazione gratuita e riservata</span>
