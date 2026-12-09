@@ -2,6 +2,8 @@ import Link from 'next/link'
 import { SITO_CONFIG as C } from '@/sito.config'
 import { tutti } from '@/lib/contenuti'
 import Icona from './Icona'
+import Marchio from './Marchio'
+import { Crediti } from '@/lib/foto'
 import Modulo from './Modulo'
 import MenuMobile from './MenuMobile'
 
@@ -60,10 +62,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
       <header className="testata">
         <div className="w">
           <Link href="/" className="marchio" aria-label={`${C.nome}, pagina iniziale`}>
-            <span className="marchio-segno">
-              <Icona n="cartellino" size={20} />
-            </span>
-            {C.nome}
+            <Marchio />
           </Link>
           <nav aria-label="Menu principale" className="menu">
             <Link href="/attivita">Attività</Link>
@@ -98,10 +97,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
           <div className="piede-griglia">
             <div>
               <Link href="/" className="marchio">
-                <span className="marchio-segno">
-                  <Icona n="cartellino" size={20} />
-                </span>
-                {C.nome}
+                <Marchio chiaro />
               </Link>
               <p>{C.descrizione}</p>
             </div>
@@ -157,6 +153,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
               </ul>
             </div>
           </div>
+          <Crediti />
           <div className="piede-legale">
             <span>
               {o.ragioneSociale}

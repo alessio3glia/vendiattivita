@@ -608,3 +608,138 @@ body { background: #fff; }
 .campo-sel input:focus-visible { outline: 3px solid var(--c-blu); outline-offset: 2px; }
 .attivita-chip .chip-tutte { background: var(--c-ink); color: #fff; border-color: var(--c-ink); }
 .citta-tutte { margin-top: 16px; }
+
+/* ================= identità: marchio, foto, rilievo ================= */
+:root { --c-segnale: #e9b44c; }
+.marchio-forma { display: inline-flex; align-items: center; gap: 11px; }
+.marchio-forma .segno { flex-shrink: 0; border-radius: 13px; box-shadow: 0 6px 16px -8px rgba(63, 36, 87, .65); }
+.marchio-parole { display: grid; line-height: 1; }
+.marchio-parole .m1 { font-size: 12.5px; font-weight: 600; letter-spacing: .01em; color: var(--c-muted); }
+.marchio-parole .m2 { font-size: 21px; font-weight: 700; letter-spacing: -0.03em; color: var(--c-ink); margin-top: 2px; }
+.marchio-forma.chiaro .m1 { color: var(--c-acc); }
+.marchio-forma.chiaro .m2 { color: #fff; }
+.marchio-forma.chiaro .segno { box-shadow: none; outline: 1px solid rgba(255, 255, 255, .14); }
+.piede .crediti { margin-top: 40px; font-size: 12.5px; color: rgba(220, 234, 250, .5); max-width: none; }
+.piede .crediti a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+/* apertura: il portico si vede davvero, il colore chiaro del sito resta dietro al testo */
+.ap-apertura { isolation: isolate; background: var(--c-cielo); }
+.ap-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transform: scale(1.12); transform-origin: 50% 40%; will-change: transform; }
+.ap-apertura::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(95deg, rgba(250, 249, 252, .97) 0%, rgba(250, 249, 252, .93) 34%, rgba(250, 249, 252, .55) 50%, rgba(250, 249, 252, .08) 66%, rgba(250, 249, 252, 0) 100%); }
+.ap-apertura::before { z-index: 0; mask-image: radial-gradient(60% 70% at 18% 45%, #000, transparent); }
+.ap-griglia { z-index: 1; }
+.checklist { background: rgba(255, 255, 255, .93); backdrop-filter: blur(14px) saturate(1.3); border-color: rgba(255, 255, 255, .8); box-shadow: 0 40px 80px -30px rgba(22, 25, 36, .55), 0 2px 6px rgba(22, 25, 36, .08); transform: perspective(1200px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+.checklist.inclinato { transition: transform .08s linear; }
+.checklist-testa, .scelta, .checklist-nota { background: transparent; }
+@media (max-width: 880px) {
+  .ap-apertura { padding-top: 250px; }
+  .ap-apertura::after { background: linear-gradient(180deg, rgba(250, 249, 252, 0) 0px, rgba(250, 249, 252, .2) 120px, rgba(250, 249, 252, .94) 240px, rgba(250, 249, 252, .97) 100%); }
+  .ap-foto { height: 340px; transform: none; }
+}
+
+/* tre vetrine alte, con la didascalia sopra la foto */
+.vetrine { padding: clamp(24px, 4vw, 48px) 0 0; }
+.vetrine-griglia { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 20px; }
+.vetrina { position: relative; display: block; min-height: 460px; height: 100%; border-radius: var(--r-l); overflow: hidden; isolation: isolate; box-shadow: var(--ombra); color: rgba(244, 242, 248, .88); text-decoration: none; transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .5s cubic-bezier(.2, .7, .2, 1), box-shadow .3s ease; }
+.vetrina.inclinato { transition: transform .08s linear; box-shadow: var(--ombra-forte); }
+.vetrina img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .6s ease; }
+.vetrina:hover img { transform: scale(1.04); }
+.vetrina::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(22, 25, 36, 0) 38%, rgba(22, 25, 36, .9) 100%); }
+.vetrina::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(600px circle at var(--lx, 50%) var(--ly, 0%), rgba(255, 255, 255, .22), rgba(255, 255, 255, 0) 45%); opacity: 0; transition: opacity .3s ease; }
+.vetrina.inclinato::before { opacity: 1; }
+.vetrina-testo { position: absolute; left: 0; right: 0; bottom: 0; display: grid; gap: 8px; padding: 26px; transform: translateZ(40px); }
+.vetrina-testo b { color: #fff; font-size: 24px; letter-spacing: -0.02em; line-height: 1.15; }
+.vetrina-testo > span:not(.vetrina-vai) { font-size: 15.5px; max-width: 32ch; }
+.vetrina-vai { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; color: var(--c-acc); font-weight: 600; font-size: 14.5px; }
+.vetrina:focus-visible { outline: 3px solid var(--c-acc); outline-offset: 3px; }
+@media (max-width: 900px) { .vetrine-griglia { grid-template-columns: minmax(0, 1fr); } .vetrina { min-height: 340px; } }
+
+/* nastro di attività e città */
+.nastro { margin-top: clamp(56px, 7vw, 88px); padding: 20px 0; background: linear-gradient(90deg, #161a26, var(--c-mare) 50%, #161a26); color: rgba(236, 240, 237, .85); overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.nastro-scorre { display: flex; width: max-content; animation: nastro 80s linear infinite; }
+.nastro:hover .nastro-scorre { animation-play-state: paused; }
+.nastro ul { display: flex; gap: 38px; margin: 0; padding: 0 19px; list-style: none; }
+.nastro li { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; font-weight: 600; font-size: 17px; letter-spacing: -0.01em; }
+.nastro li svg { color: var(--c-acc); }
+@keyframes nastro { to { transform: translateX(-50%); } }
+.nastro + .sezione { padding-top: clamp(72px, 9vw, 120px); }
+
+/* categorie con la foto */
+.categoria-foto { padding: 0; overflow: hidden; gap: 8px; }
+.categoria-img { position: relative; display: block; aspect-ratio: 4 / 3; background: var(--c-cielo); overflow: hidden; }
+.categoria-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.categoria-foto:hover .categoria-img img { transform: scale(1.05); }
+.categoria-foto .ico { margin: -34px 0 0 18px; background: #fff; z-index: 1; }
+.categoria-foto h3, .categoria-foto ul, .categoria-foto .categoria-altre { padding-inline: 20px; }
+.categoria-foto > :last-child { padding-bottom: 20px; }
+
+/* SCIA: il timbro sul foglio */
+.scia-testa { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: center; margin-bottom: 48px; }
+.scia-testa .testa { margin-bottom: 0; }
+.timbro-scena { display: grid; place-items: center; width: 280px; height: 250px; border-radius: var(--r-xl); background: radial-gradient(80% 70% at 40% 30%, #fff 0%, var(--c-cielo) 60%, var(--c-cielo-2) 100%); border: 1px solid var(--c-line); box-shadow: inset 0 1px 0 #fff, var(--ombra); }
+.timbro { filter: drop-shadow(0 18px 22px rgba(22, 25, 36, .22)); }
+.timbro svg { width: 100%; height: 100%; overflow: visible; }
+.timbro-corpo { animation: timbro 7s cubic-bezier(.45, 0, .2, 1) infinite; }
+.timbro-ombra { transform-box: fill-box; transform-origin: center; animation: timbro-ombra 7s cubic-bezier(.45, 0, .2, 1) infinite; }
+@keyframes timbro { 0%, 100% { transform: translateY(-12px); } 45%, 55% { transform: translateY(12px); } }
+@keyframes timbro-ombra { 0%, 100% { transform: scale(1.18); opacity: .55; } 45%, 55% { transform: scale(.9); opacity: 1; } }
+@media (max-width: 880px) { .scia-testa { grid-template-columns: minmax(0, 1fr); } .timbro-scena { width: 100%; height: 220px; } }
+
+/* il servizio principale: pannello verde con il portico dietro */
+.pannello-foto > * { position: relative; z-index: 1; }
+.pannello-foto > .pannello-sfondo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.servizi-pannello.pannello-foto::before { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(100deg, rgba(31, 36, 51, .97) 0%, rgba(31, 36, 51, .92) 48%, rgba(31, 36, 51, .6) 75%, rgba(31, 36, 51, .35) 100%); }
+@media (max-width: 880px) { .servizi-pannello.pannello-foto::before { background: linear-gradient(180deg, rgba(31, 36, 51, .55) 0%, rgba(31, 36, 51, .95) 220px); } .servizi-pannello.pannello-foto { padding-top: 200px; } }
+
+/* intestazioni a pannello delle pagine: il portico dietro, il testo sul chiaro */
+.testa-pagina-pannello { position: relative; overflow: hidden; background: linear-gradient(95deg, var(--c-cielo) 0%, var(--c-cielo) 46%, rgba(245, 243, 247, .78) 62%, rgba(245, 243, 247, .1) 100%), url(/foto/borgo-960.jpg) 50% 40% / cover; }
+@media (max-width: 880px) { .testa-pagina-pannello { background: linear-gradient(180deg, rgba(245, 243, 247, .55) 0%, rgba(245, 243, 247, .96) 140px), url(/foto/borgo-960.jpg) 50% 30% / 100% auto no-repeat, var(--c-cielo); padding-top: 120px; } }
+
+/* ---------- finitura: icone in rilievo ---------- */
+.ico { position: relative; border: 1px solid rgba(255, 255, 255, .85); box-shadow: inset 0 1px 0 #fff, inset 0 -2px 4px rgba(63, 36, 87, .1), 0 10px 20px -10px rgba(107, 62, 142, .5), 0 2px 4px rgba(27, 31, 28, .06); }
+.ico::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(150deg, rgba(255, 255, 255, .8) 0%, rgba(255, 255, 255, 0) 55%); pointer-events: none; }
+.ico svg { position: relative; filter: drop-shadow(0 1px 0 rgba(255, 255, 255, .8)); }
+.pannello-blu .ico, .contatto-riga .ico, .errore-carta.scura .ico { border-color: rgba(255, 255, 255, .25); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 10px 24px -12px rgba(0, 0, 0, .5); }
+.pannello-blu .ico::before, .contatto-riga .ico::before { background: linear-gradient(150deg, rgba(255, 255, 255, .2), rgba(255, 255, 255, 0) 60%); }
+.pannello-blu .ico svg, .contatto-riga .ico svg { filter: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .nastro-scorre, .timbro-corpo, .timbro-ombra { animation: none; }
+  .checklist, .vetrina { transform: none !important; }
+  .vetrina img, .categoria-img img { transition: none; }
+}
+/* correzioni dopo gli screenshot */
+.pannello-foto { isolation: isolate; }
+.pannello-foto > .pannello-sfondo { z-index: -1; }
+.servizi-pannello.pannello-foto::before { z-index: 0; }
+.ap-apertura::after { background: linear-gradient(95deg, rgba(250, 249, 252, .98) 0%, rgba(250, 249, 252, .95) 38%, rgba(250, 249, 252, .6) 50%, rgba(250, 249, 252, .1) 62%, rgba(250, 249, 252, 0) 100%); }
+.vetrina::after { background: linear-gradient(180deg, rgba(22, 25, 36, 0) 30%, rgba(22, 25, 36, .55) 58%, rgba(22, 25, 36, .94) 100%); }
+@media (max-width: 880px) { .ap-apertura::after { background: linear-gradient(180deg, rgba(250, 249, 252, 0) 0px, rgba(250, 249, 252, .2) 120px, rgba(250, 249, 252, .94) 240px, rgba(250, 249, 252, .97) 100%); } }
+.testa-pagina-pannello { background: linear-gradient(95deg, var(--c-cielo) 0%, var(--c-cielo) 58%, rgba(245, 243, 247, .8) 70%, rgba(245, 243, 247, .1) 100%), url(/foto/borgo-960.jpg) 50% 40% / cover; }
+@media (max-width: 880px) {
+  .testa-pagina-pannello { background: linear-gradient(180deg, rgba(245, 243, 247, .55) 0%, rgba(245, 243, 247, .96) 140px), url(/foto/borgo-960.jpg) 50% 30% / 100% auto no-repeat, var(--c-cielo); }
+  .ap-apertura::after { background: linear-gradient(180deg, rgba(245, 243, 247, 0) 0px, rgba(245, 243, 247, .25) 120px, rgba(245, 243, 247, .95) 230px, var(--c-cielo) 300px); }
+}
+@media (max-width: 880px) { .testa-pagina-pannello { background: linear-gradient(180deg, rgba(245, 243, 247, .35) 0%, rgba(245, 243, 247, .96) 150px), url(/foto/borgo-960.jpg) 50% 0 / 100% auto no-repeat, var(--c-cielo); } }
+
+/* ---------- Vendi Attività: chiave, scheda principale ---------- */
+.chiave { filter: drop-shadow(0 18px 22px rgba(31, 36, 51, .22)); }
+.chiave svg { width: 100%; height: 100%; overflow: visible; }
+.chiave-cartellino { transform-box: view-box; transform-origin: 50px 96px; animation: cartellino 6s ease-in-out infinite alternate; }
+@keyframes cartellino { from { transform: rotate(-7deg); } to { transform: rotate(9deg); } }
+.timbro-scena { background: radial-gradient(80% 70% at 40% 30%, #fff 0%, var(--c-cielo) 60%, var(--c-cielo-2) 100%); }
+
+.ademp-principale { position: relative; isolation: isolate; overflow: hidden; color: rgba(244, 242, 248, .88); border-color: transparent; }
+.ademp-principale .ademp-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .6s ease; }
+.ademp-principale::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(31, 36, 51, .05) 0%, rgba(31, 36, 51, .45) 40%, rgba(31, 36, 51, .94) 100%); }
+.ademp-principale:hover .ademp-foto { transform: scale(1.04); }
+.ademp-principale h3 { color: #fff; font-size: 24px; }
+.ademp-principale .ademp-num { color: rgba(255, 255, 255, .5); }
+.ademp-principale .ico { background: linear-gradient(150deg, rgba(255, 255, 255, .25), rgba(255, 255, 255, .08)); color: #fff; border-color: rgba(255, 255, 255, .3); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 10px 24px -12px rgba(0, 0, 0, .5); }
+.ademp-principale .ico svg { filter: none; }
+@media (min-width: 1025px) { .ademp-principale { grid-row: span 2; align-content: end; min-height: 420px; } .ademp-principale .ademp-testa { margin-top: auto; } }
+@media (max-width: 1024px) { .ademp-principale { grid-column: 1 / -1; min-height: 300px; align-content: end; } }
+@media (prefers-reduced-motion: reduce) { .chiave-cartellino { animation: none; } .ademp-principale .ademp-foto { transition: none; } }
+@media (max-width: 880px) { .testa-pagina-pannello { background: linear-gradient(180deg, rgba(245, 243, 247, .3) 0%, rgba(245, 243, 247, .9) 140px, var(--c-cielo) 220px), url(/foto/borgo-960.jpg) 50% 0 / 100% auto no-repeat, var(--c-cielo); } }
+.ap-apertura::after { background: linear-gradient(95deg, rgba(250, 249, 252, .98) 0%, rgba(250, 249, 252, .95) 42%, rgba(250, 249, 252, .55) 52%, rgba(250, 249, 252, 0) 64%); }
+@media (max-width: 880px) { .ap-apertura::after { background: linear-gradient(180deg, rgba(245, 243, 247, 0) 0px, rgba(245, 243, 247, .25) 120px, rgba(245, 243, 247, .95) 230px, var(--c-cielo) 300px); } }

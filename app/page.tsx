@@ -1,6 +1,8 @@
 import Link from "next/link";
 import Cornice, { Richiesta } from "@/components/Cornice";
 import Icona from "@/components/Icona";
+import Chiave from "@/components/Chiave";
+import { FOTO, src, srcSet, type Foto } from "@/lib/foto";
 import { SITO_CONFIG as C } from "@/sito.config";
 import { ld, tutti } from "@/lib/contenuti";
 import { CATEGORIE } from "@/lib/html";
@@ -25,6 +27,8 @@ const PIU_CERCATE = ["vendere-un-bar", "vendere-un-ristorante", "vendere-una-tab
   "vendere-un-centro-estetico", "vendere-un-negozio-di-abbigliamento", "vendere-un-negozio-di-alimentari", "vendere-una-pizzeria-al-taglio-o-da-asporto",
   "vendere-un-bed-and-breakfast", "vendere-una-farmacia", "vendere-uno-stabilimento-balneare", "vendere-una-palestra", "vendere-un-edicola", "vendere-una-gelateria-o-pasticceria", "vendere-un-albergo"];
 
+const PRINCIPALI = ["roma", "milano", "napoli", "torino", "palermo", "genova", "bologna", "firenze", "bari", "catania", "venezia", "verona"];
+
 const FAQ = [
   { d: "Come si vende un’attività commerciale?", r: "Si cede l’azienda con atto pubblico o scrittura privata autenticata dal notaio, che la deposita al Registro delle imprese entro 30 giorni (art. 2556 c.c.). Poi chi compra presenta il subingresso al Comune con i propri requisiti." },
   { d: "Quanto si paga di tasse quando si vende un’attività?", r: "La cessione è fuori campo IVA e paga l’imposta di registro, di regola a carico di chi compra: 3% sull’avviamento e sui beni mobili, di più sugli immobili. Chi vende può avere una plusvalenza tassata come reddito." },
@@ -38,6 +42,14 @@ export default function Home() {
   const guide = tutti("guida");
   const nomeA = (x?: string) => (x ?? "").replace(/^(una|uno|un’|un)\s*/i, "").replace(/^./, (c) => c.toUpperCase());
   const ICO_CAT: Record<string, string> = { ristorazione: "posate", commercio: "negozio", benessere: "forbici", servizi: "chiave", turismo: "edificio" };
+  const FOTO_CAT: Record<string, Foto> = { ristorazione: FOTO.gastronomia, commercio: FOTO.bottega, benessere: FOTO.barbiere, servizi: FOTO.ufficio, turismo: FOTO.camera };
+  const citta = tutti("luogo");
+  const url = (slug: string) => attivita.find((a) => a.slug === slug)?.url ?? "/attivita";
+  // Il nastro: attività più cercate e città principali, prese dai contenuti del sito.
+  const nastro = [
+    ...PIU_CERCATE.map((slug) => attivita.find((a) => a.slug === slug)).filter((a): a is NonNullable<typeof a> => Boolean(a)).map((a) => ({ t: a.breve ?? nomeA(a.luogo), ico: "negozio" })),
+    ...PRINCIPALI.map((slug) => citta.find((c) => c.slug === slug)).filter((c): c is NonNullable<typeof c> => Boolean(c)).map((c) => ({ t: c.luogo ?? "", ico: "pin" })),
+  ].filter((x) => x.t);
   const faqLd = ld({
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -48,6 +60,7 @@ export default function Home() {
       <div dangerouslySetInnerHTML={{ __html: faqLd }} />
 
       <section className="ap-apertura">
+        <img className="ap-foto" data-parallax="0.1" src={src(FOTO.borgo)} srcSet={srcSet(FOTO.borgo)} sizes="100vw" alt="" fetchPriority="high" style={{ objectPosition: FOTO.borgo.pos }} />
         <div className="w ap-griglia">
           <div className="ap-testo">
             <span className="occhiello">Valutazione gratuita e riservata</span>
@@ -75,7 +88,7 @@ export default function Home() {
             </ul>
           </div>
 
-          <div className="checklist" aria-label="Il percorso di una vendita">
+          <div className="checklist" data-tilt="4" aria-label="Il percorso di una vendita">
             <div className="checklist-testa">
               <b>Il percorso di una vendita</b>
               <span>{PERCORSO.length} passaggi</span>
@@ -100,6 +113,54 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="vetrine" aria-labelledby="vetrine-titolo">
+        <div className="w">
+          <div className="testa testa-split">
+            <div>
+              <span className="occhiello">Dal bancone alla vetrina</span>
+              <h2 id="vetrine-titolo">Ogni attività passa di mano a modo suo.</h2>
+            </div>
+            <p>L’atto dal notaio è lo stesso per tutti. Cambiano i requisiti di chi compra e il modo in cui passano i titoli.</p>
+          </div>
+          <div className="vetrine-griglia">
+            {[
+              { f: FOTO.bar, t: "Bar", p: "Chi compra presenta il subingresso e deve avere i requisiti morali e professionali.", href: url("vendere-un-bar") },
+              { f: FOTO.trattorie, t: "Ristorante e pizzeria", p: "Cessione d’azienda dal notaio; registro al 3% su avviamento e beni mobili.", href: url("vendere-un-ristorante") },
+              { f: FOTO.grucce, t: "Negozio di abbigliamento", p: "A chi compra bastano i requisiti morali; il titolo passa con il subingresso.", href: url("vendere-un-negozio-di-abbigliamento") },
+            ].map((b, i) => (
+              <div className="rv" key={b.t} style={{ ["--d" as string]: i }}>
+                <Link href={b.href} className="vetrina" data-tilt="7">
+                  <img src={src(b.f)} srcSet={srcSet(b.f)} sizes="(max-width: 900px) 100vw, 480px" alt={b.f.alt} loading="lazy" style={{ objectPosition: b.f.pos }} />
+                  <span className="vetrina-testo">
+                    <b>{b.t}</b>
+                    <span>{b.p}</span>
+                    <span className="vetrina-vai">
+                      Come si vende <Icona n="freccia" size={16} />
+                    </span>
+                  </span>
+                </Link>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {nastro.length > 8 && (
+        <section className="nastro" aria-label="Alcune attività e città delle nostre guide">
+          <div className="nastro-scorre">
+            {[0, 1].map((k) => (
+              <ul key={k} aria-hidden={k === 1 ? true : undefined}>
+                {nastro.map((x) => (
+                  <li key={x.t}>
+                    <Icona n={x.ico} size={16} /> {x.t}
+                  </li>
+                ))}
+              </ul>
+            ))}
+          </div>
+        </section>
+      )}
+
       <section className="sezione" id="percorso">
         <div className="w">
           <div className="testa testa-split">
@@ -111,7 +172,8 @@ export default function Home() {
           </div>
           <div className="ademp-griglia">
             {PERCORSO.map((x, i) => (
-              <Link href={x.href} className="ademp rv" key={x.nome} style={{ ["--d" as string]: i % 4 }}>
+              <Link href={x.href} className={`ademp rv${i === 0 ? " ademp-principale" : ""}`} key={x.nome} style={{ ["--d" as string]: i % 4 }}>
+                {i === 0 && <img className="ademp-foto" src={src(FOTO.borgo)} srcSet={srcSet(FOTO.borgo)} sizes="(max-width: 600px) 100vw, 320px" alt="" loading="lazy" style={{ objectPosition: "78% 60%" }} />}
                 <span className="ademp-testa">
                   <span className="ico">
                     <Icona n={x.ico} />
@@ -140,7 +202,12 @@ export default function Home() {
               const del = attivita.filter((a) => a.tema === k);
               if (!del.length) return null;
               return (
-                <Link href={`/attivita#${k}`} className="categoria rv" key={k} style={{ ["--d" as string]: i }}>
+                <Link href={`/attivita#${k}`} className="categoria categoria-foto rv" key={k} style={{ ["--d" as string]: i }}>
+                  {FOTO_CAT[k] && (
+                    <span className="categoria-img">
+                      <img src={src(FOTO_CAT[k])} srcSet={srcSet(FOTO_CAT[k])} sizes="(max-width: 600px) 100vw, 260px" alt="" loading="lazy" style={{ objectPosition: FOTO_CAT[k].pos }} />
+                    </span>
+                  )}
                   <span className="ico">
                     <Icona n={ICO_CAT[k] ?? "negozio"} />
                   </span>
@@ -172,12 +239,15 @@ export default function Home() {
 
       <section className="sezione" id="guide">
         <div className="w">
-          <div className="testa testa-split">
-            <div>
+          <div className="scia-testa">
+            <div className="testa">
               <span className="occhiello">Le guide</span>
               <h2>Tutto quello che passa con l’azienda.</h2>
+              <p>Contratti, dipendenti, locale, divieto di concorrenza, debiti: cosa prevede la legge e come si scrive nell’atto.</p>
             </div>
-            <p>Contratti, dipendenti, locale, divieto di concorrenza, debiti: cosa prevede la legge e come si scrive nell’atto.</p>
+            <div className="timbro-scena">
+              <Chiave size={230} />
+            </div>
           </div>
           <div className="pratiche-lista">
             {guide.map((g, i) => (

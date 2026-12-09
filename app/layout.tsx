@@ -4,6 +4,7 @@ import { Archivo } from 'next/font/google'
 import { SITO_CONFIG as C, URL_SITO } from '@/sito.config'
 import './globals.css'
 import Rivela from '@/components/Rivela'
+import Effetti from '@/components/Effetti'
 
 // Caratteri scaricati al momento della build e serviti dal sito (nessuna richiesta a Google dal browser).
 const testo = Archivo({ subsets: ['latin'], weight: ['400', '500', '600', '700'], display: 'swap', variable: '--f-testo' })
@@ -61,6 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORG).replace(/</g, '\\u003c') }} />
         {children}
         <Rivela />
+        <Effetti />
         {/* Vercel Web Analytics: senza cookie */}
         <Script src="/_vercel/insights/script.js" strategy="afterInteractive" />
       </body>
