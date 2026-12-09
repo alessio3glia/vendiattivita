@@ -24,12 +24,23 @@ fonti:
   url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1986-04-26;131
 slug: vendere-un-attivita-a-rate
 pubblicato: '2026-11-28'
-aggiornato: '2026-11-28'
+aggiornato: '2026-12-09'
 ---
 
 # Vendere un’attività con pagamento a rate: riserva di proprietà e garanzie
 
 **Molti compratori non hanno l’intero prezzo subito. Dilazionare il pagamento allarga il numero di interessati, ma sposta un rischio su chi vende: che le rate non vengano pagate quando l’attività è già nelle mani del compratore. Il Codice civile offre uno strumento preciso, la vendita con riserva della proprietà.**
+
+## Chi garantisce il venditore nel caso di pagamento a rate?
+
+Nel pagamento a rate il venditore è garantito solo dalle tutele che mette nell’atto di cessione: la prima è la riserva della proprietà, per cui l’attività resta sua fino all’ultima rata (art. 1523 c.c.) e la riserva vale anche contro i creditori del compratore se l’atto ha data certa (art. 1524). A pagare al posto del compratore può essere solo un terzo che si è impegnato a farlo, come una banca con una fideiussione a prima richiesta sul residuo prezzo o un fideiussore personale solvibile; altrimenti non c’è nessun garante automatico.
+
+| Garanzia | Chi copre il venditore |
+|---|---|
+| Riserva di proprietà | la legge: l’attività resta del venditore fino all’ultima rata |
+| Fideiussione bancaria a prima richiesta | la banca, che paga il residuo se il compratore non paga |
+| Fideiussione personale | un terzo solvibile, con il proprio patrimonio |
+| Pegno o ipoteca | il bene dato in garanzia |
 
 ## Come funziona la riserva di proprietà
 

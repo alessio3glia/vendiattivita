@@ -25,12 +25,18 @@ fonti:
 - nome: D.Lgs. 23 maggio 2011, n. 79 (Codice del turismo)
   url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2011-05-23;79
 pubblicato: '2026-11-28'
-aggiornato: '2026-11-28'
+aggiornato: '2026-12-09'
 ---
 
 # Vendere un’agenzia di viaggi nelle Marche
 
 **Vendere un’agenzia di viaggi nelle Marche significa passare a un nuovo titolare un’attività con regole regionali proprie, oltre a quelle nazionali. Per il titolo: chi compra presenta il subingresso con i propri requisiti. Ecco cosa prevede la Regione e cosa verificherà il compratore prima di firmare.**
+
+## Cessione licenza agenzia di viaggi: come funziona
+
+Nelle Marche, come nel resto d’Italia, un’agenzia di viaggi non ha una licenza da vendere da sola: si apre con una SCIA al Comune, quindi si cede l’azienda con un atto dal notaio, depositato al Registro delle imprese entro 30 giorni (art. 2556 c.c.). Il titolo passa al compratore solo quando presenta il subingresso al Comune, anche tramite SUAP, con i propri requisiti: un direttore tecnico iscritto nell’elenco regionale e le polizze e garanzie verso i clienti richieste dalla l.r. 9/2006 e dal Codice del turismo.
+
+Se il compratore non ha questi requisiti, la cessione dell’azienda resta valida ma l’agenzia non può operare a suo nome finché non li ottiene.
 
 ## Le norme nelle Marche
 

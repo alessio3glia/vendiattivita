@@ -32,7 +32,7 @@ fonti:
 - nome: AIBBA, normativa extra-alberghiera Toscana (scheda verificata il 24/08/2026)
   url: https://www.aibba.it/normative-regionali/toscana.html
 pubblicato: '2026-11-28'
-aggiornato: '2026-11-28'
+aggiornato: '2026-12-09'
 ---
 
 # Vendere un bed and breakfast a Prato
@@ -40,6 +40,12 @@ aggiornato: '2026-11-28'
 **Per vendere un bed and breakfast a Prato si firma la cessione d’azienda dal notaio; chi compra presenta il subingresso con i propri requisiti. Gli uffici sono quelli di Prato: SUAP del Comune di Prato e Camera di Commercio di Pistoia-Prato.**
 
 Questa pagina unisce la [scheda su come vendere un bed and breakfast](/attivita/vendere-un-bed-and-breakfast) e le [informazioni per vendere un’attività a Prato](/citta/prato).
+
+## Vendita bed and breakfast Toscana, Prato: come funziona
+
+La vendita di un bed and breakfast a Prato si fa con un atto di cessione d’azienda firmato dal notaio, che lo deposita entro 30 giorni al Registro delle imprese della Camera di Commercio di Pistoia-Prato; il compratore presenta poi il subingresso al SUAP del Comune di Prato con i propri requisiti. In Toscana il B&B si gestisce solo in forma imprenditoriale, con al massimo 6 camere e 12 posti letto (l.r. 61/2024, Testo unico del turismo), quindi chi compra deve avere un’impresa e rispettare questi limiti.
+
+Prima della firma il compratore controlla CIN, rilevatori di gas e monossido, estintori e la planimetria delle camere: averli in ordine rende la trattativa più rapida.
 
 ## Come passa il bed and breakfast al compratore a Prato
 
