@@ -100,7 +100,7 @@ export const FOTO = {
 export type NomeFoto = keyof typeof FOTO
 
 export function urlFoto(f: Foto, larghezza: number) {
-  return `https://upload.wikimedia.org/wikipedia/commons/thumb/${f.dir}/${f.file}/${larghezza}px-${f.file}`
+  return `/wm/thumb/${f.dir}/${f.file}/${larghezza}px-${f.file}`
 }
 
 // Le miniature più larghe dell'originale non esistono: si offrono solo quelle possibili.
