@@ -29,11 +29,11 @@ export async function og(titolo: string, sopra?: string) {
           backgroundColor: '#f4f3ef',
           backgroundImage: 'linear-gradient(rgba(27,31,28,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(27,31,28,.045) 1px, transparent 1px)',
           backgroundSize: '44px 44px',
-          borderBottom: '14px solid #6b3e8e',
+          borderBottom: '14px solid #1e3a30',
         }}
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
-          <div style={{ width: 60, height: 60, borderRadius: 14, background: '#6b3e8e', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+          <div style={{ width: 60, height: 60, borderRadius: 14, background: '#1e3a30', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
               <path d="M20 6 9 17l-5-5" />
             </svg>
@@ -41,7 +41,7 @@ export async function og(titolo: string, sopra?: string) {
           <div style={{ fontSize: 32, fontWeight: 700, letterSpacing: -0.5 }}>{C.nome}</div>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 22 }}>
-          {sopra && <div style={{ fontSize: 28, fontWeight: 500, color: '#6b3e8e' }}>{sopra}</div>}
+          {sopra && <div style={{ fontSize: 28, fontWeight: 500, color: '#1e3a30' }}>{sopra}</div>}
           <div style={{ fontSize: corpo, fontWeight: 700, lineHeight: 1.06, letterSpacing: -1.5, maxWidth: 1020 }}>{titolo}</div>
         </div>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: 26, fontWeight: 500, color: '#4f554f' }}>

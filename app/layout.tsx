@@ -1,12 +1,14 @@
 import type { Metadata, Viewport } from 'next'
 import Script from 'next/script'
-import { Archivo } from 'next/font/google'
+import { Bodoni_Moda, Instrument_Sans } from 'next/font/google'
 import { SITO_CONFIG as C, URL_SITO } from '@/sito.config'
 import './globals.css'
 import Rivela from '@/components/Rivela'
 
 // Caratteri scaricati al momento della build e serviti dal sito (nessuna richiesta a Google dal browser).
-const testo = Archivo({ subsets: ['latin'], weight: ['400', '500', '600', '700'], display: 'swap', variable: '--f-testo' })
+// Bodoni per i titoli, come le insegne e le targhe delle botteghe italiane; Instrument Sans per leggere.
+const testo = Instrument_Sans({ subsets: ['latin'], display: 'swap', variable: '--f-testo' })
+const titolo = Bodoni_Moda({ subsets: ['latin'], axes: ['opsz'], display: 'swap', variable: '--f-bodoni' })
 
 export const metadata: Metadata = {
   metadataBase: new URL(URL_SITO),
@@ -22,7 +24,7 @@ export const metadata: Metadata = {
 }
 
 // Colore della barra del browser sul telefono.
-export const viewport: Viewport = { themeColor: '#6b3e8e' }
+export const viewport: Viewport = { themeColor: '#1e3a30' }
 
 // Chi siamo, in formato leggibile da Google e dai motori AI (schema.org).
 const o = C.organizzazione
@@ -49,7 +51,7 @@ const ORG = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="it" className={testo.variable}>
+    <html lang="it" className={`${testo.variable} ${titolo.variable}`}>
       <body>
         {/* Animazioni di comparsa: attive solo con JavaScript, il contenuto resta visibile senza. */}
         <script

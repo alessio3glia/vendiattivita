@@ -16,12 +16,12 @@ export const SITO_CONFIG = {
   inCostruzione: false,
 
   stile: {
-    font: 'archivo' as 'archivo' | 'public-sans',
-    inchiostro: '#1F2433',
-    accento: '#6B3E8E',
-    segnale: '#E9B44C',
-    superficie: '#F5F3F7',
-    linea: '#E0DAE6',
+    font: 'bodoni-instrument' as string,
+    inchiostro: '#1C2420',
+    accento: '#1E3A30',
+    segnale: '#B4893A',
+    superficie: '#F1F3EF',
+    linea: '#D6DBD3',
   },
   decoro: 'checklist' as 'rotta' | 'checklist',
 

@@ -34,7 +34,7 @@ export default function Modulo({ breve = false }: { breve?: boolean }) {
     return (
       <div className={`modulo ${breve ? 'breve' : ''}`}>
         <p className="esito" role="status">
-          Richiesta inviata. Ti ricontatta un professionista della tua città all&apos;indirizzo che hai indicato.
+          Richiesta inviata. Ti ricontattiamo ai recapiti che hai indicato per la valutazione, in modo riservato.
         </p>
       </div>
     )

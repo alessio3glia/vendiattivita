@@ -15,7 +15,7 @@ function tabellaDati(c: Contenuto) {
 function laterale(c: Contenuto) {
   return `<aside class="laterale">
   ${tabellaDati(c)}
-  <div class="box-cta"><p>${esc(C.testoModulo)}</p><a class="btn btn-bianco" href="#preventivo">Trova un professionista</a></div>
+  <div class="box-cta"><p>${esc(C.testoModulo)}</p><a class="btn btn-bianco" href="#preventivo">Chiedi una valutazione</a></div>
 </aside>`
 }
 
