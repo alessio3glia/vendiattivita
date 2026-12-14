@@ -1,5 +1,5 @@
 ---
-titolo: 'Vendere un salone da parrucchiere: cessione, requisiti del compratore e passaggio del titolo'
+titolo: 'Vendere un salone da parrucchiere: cessione e requisiti'
 descrizione: Per vendere un salone da parrucchiere si cede l’azienda con atto dal notaio, depositato entro 30 giorni al Registro delle imprese; chi compra presenta il subingresso con i propri requisiti. Requisiti di chi compra, verifiche, documenti e imposte.
 slug: vendere-un-salone-da-parrucchiere
 tema: benessere

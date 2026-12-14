@@ -1,3 +1,4 @@
+import { indicizzabile } from '@/lib/noindex'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Cornice from '@/components/Cornice'
@@ -16,7 +17,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string; foglia: string }> }): Promise<Metadata> {
   const { slug, foglia: f } = await params
   const c = foglia(slug, f)
-  return c ? { title: titolo(c.titolo), description: descrizione(c.descrizione), alternates: { canonical: c.url } } : {}
+  return c ? { title: titolo(c.titolo), description: descrizione(c.descrizione), alternates: { canonical: c.url }, ...(indicizzabile(c.url) ? {} : { robots: { index: false, follow: true } }) } : {}
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string; foglia: string }> }) {

@@ -1,6 +1,6 @@
 ---
-titolo: 'Subingresso e licenze: come passa l’attività al nuovo titolare'
-descrizione: Dopo l’atto di cessione, chi compra presenta al SUAP del Comune la SCIA di subingresso con i propri requisiti. Le licenze contingentate o in concessione (taxi, tabaccherie, farmacie, stabilimenti balneari) passano solo con l’autorizzazione dell’ente che le rilascia.
+titolo: 'Subingresso: come passano licenze e autorizzazioni a chi compra'
+descrizione: 'Dopo la cessione chi compra presenta al SUAP la SCIA di subingresso. Taxi, tabaccherie, farmacie e lidi passano solo con il via libera dell’ente.'
 tema: licenze
 breve: Subingresso
 dati:
@@ -56,3 +56,5 @@ Chi subentra deve avere i **requisiti morali** e, per alimentari e somministrazi
 - Che non ci siano **sanzioni o sospensioni** in corso.
 
 Chi vende fa bene a raccogliere questi documenti prima di cercare il compratore: [documenti per vendere un’attività](/guide/documenti-per-vendere-un-attivita).
+
+Per chi compra, la pratica vista dal suo lato: [subingresso, come rilevare un’attività già aperta](https://www.aprireattivita.com/guide/subingresso).

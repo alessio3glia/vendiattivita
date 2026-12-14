@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { SITO_CONFIG as C, URL_SITO } from '@/sito.config'
 import { tutti } from '@/lib/contenuti'
+import { indicizzabile } from '@/lib/noindex'
 
 export const revalidate = 3600
 
@@ -13,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const attivita = tutti('attivita')
   const pratiche = tutti('pratica')
   const regioni = tutti('regione')
-  const foglie = tutti('foglia')
+  const foglie = tutti('foglia').filter((f) => indicizzabile(f.url))
   const ultimo = [...articoli, ...guide, ...luoghi].reduce((m, c) => (c.aggiornato > m ? c.aggiornato : m), '2026-11-22')
   const voce = (u: string, lastModified: string, priority: number) => ({ url: URL_SITO + u, lastModified: lastModified || ultimo, priority })
   return [

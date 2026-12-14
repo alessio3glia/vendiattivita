@@ -1,6 +1,6 @@
 ---
-titolo: 'Vendere una tabaccheria: cessione, requisiti del compratore e passaggio del titolo'
-descrizione: Per vendere una tabaccheria si cede l’azienda con atto dal notaio, depositato entro 30 giorni al Registro delle imprese; serve l’autorizzazione dell’ADM al trasferimento della rivendita. Requisiti di chi compra, verifiche, documenti e imposte.
+titolo: 'Vendere una tabaccheria: cessione e passaggio della licenza'
+descrizione: 'Si cede l’azienda con atto dal notaio e serve l’autorizzazione dell’ADM al trasferimento della rivendita. Requisiti di chi compra, verifiche e passaggi.'
 slug: vendere-una-tabaccheria
 tema: commercio
 breve: Tabaccheria

@@ -23,6 +23,7 @@ export default function Modulo({ breve = false }: { breve?: boolean }) {
       })
       const j = await r.json().catch(() => ({}))
       if (!r.ok || !j.ok) throw new Error(j.error || 'Invio non riuscito')
+      try { (window as unknown as { va?: (e: string, p: object) => void }).va?.('event', { name: 'lead', data: { pagina: window.location.pathname } }) } catch {}
       setStato('ok')
     } catch (err) {
       setErrore(err instanceof Error ? err.message : 'Invio non riuscito')

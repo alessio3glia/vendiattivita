@@ -1,5 +1,5 @@
 ---
-titolo: Il contratto d’affitto del locale quando vendi l’attività
+titolo: 'Vendi l’attività: cosa succede al contratto d’affitto del locale'
 descrizione: Chi vende l’azienda può cedere il contratto di locazione del locale insieme all’azienda anche senza il consenso del proprietario, con una raccomandata con avviso di ricevimento. Il proprietario può opporsi per gravi motivi entro 30 giorni (legge 392/1978, art. 36).
 tema: persone
 breve: Affitto del locale

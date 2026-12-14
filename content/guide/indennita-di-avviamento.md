@@ -1,5 +1,5 @@
 ---
-titolo: 'Indennità di avviamento: 18 mensilità se il proprietario non rinnova il locale'
+titolo: 'Indennità di avviamento: 18 mensilità, quando spetta e quando no'
 descrizione: Se il contratto di locazione di un locale aperto al pubblico finisce senza colpa, disdetta o recesso del conduttore, il proprietario deve pagare un’indennità per la perdita dell’avviamento di 18 mensilità dell’ultimo canone, 21 per gli alberghi (art. 34 L. 392/1978). Conta anche quando si vende l’attività.
 tema: persone
 breve: Indennità di avviamento

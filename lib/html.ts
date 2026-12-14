@@ -1,6 +1,7 @@
 // HTML delle pagine di contenuto. È HTML già pronto (server), così Google e le AI leggono tutto subito.
 import { SITO_CONFIG } from '@/sito.config'
 import { type Contenuto, correlati, dataIt, esc, foglie, jsonLd, ld, trova, tutti } from './contenuti'
+import { CTA } from './cta'
 
 const C = SITO_CONFIG
 
@@ -152,6 +153,17 @@ function regioneDiCitta(c: Contenuto) {
   return r ? `<p class="sub">Le regole regionali valide anche qui: <a href="${r.url}">${esc(r.titolo)}</a>.</p>` : ''
 }
 
+// Invito a metà testo: su telefono la colonna laterale scende in fondo, così il contatto arriva prima.
+// Il testo si può adattare pagina per pagina in lib/cta.ts.
+function conCta(c: Contenuto) {
+  const h = c.html
+  const primo = h.indexOf('<h2')
+  const secondo = primo < 0 ? -1 : h.indexOf('<h2', primo + 3)
+  if (secondo < 0) return h
+  const box = `<div class="box-cta cta-dentro"><p>${esc(CTA[c.url] ?? C.testoModulo)}</p><a class="btn btn-bianco" href="#preventivo">Trova un professionista</a></div>`
+  return h.slice(0, secondo) + box + h.slice(secondo)
+}
+
 export function paginaContenuto(c: Contenuto) {
   const rel = c.tipo === 'luogo' || c.tipo === 'regione' || c.tipo === 'foglia' ? [] : correlati(c)
   const toc =
@@ -181,7 +193,7 @@ export function paginaContenuto(c: Contenuto) {
   ${c.tipo === 'guida' ? navGuide(c) : c.tipo === 'attivita' ? navAttivita(c) : c.tipo === 'pratica' ? navPratiche(c) : c.tipo === 'regione' ? navRegioni(c) : c.tipo === 'foglia' ? navFoglia(c) : ''}
   <article class="art">
     ${toc}
-    <div class="corpo">${c.html}</div>
+    <div class="corpo">${conCta(c)}</div>
     ${c.tipo === 'pratica' ? attivitaCollegate(c) : ''}
     ${faq(c)}
     ${fonti(c)}
